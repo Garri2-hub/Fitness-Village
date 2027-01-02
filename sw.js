@@ -1,8 +1,8 @@
 // Funciona sin conexión: guarda la aplicación al instalarse y la sirve desde la caché.
 // Los datos del usuario NO pasan por aquí: viven en IndexedDB y una actualización no los toca.
-const VERSION = '041fe4f0ba'
+const VERSION = '4dbe66141e'
 const CACHE = `fitness-village-${VERSION}`
-const FILES = ["./index.html","./app.0318398201.js","./app.834592145a.css","./apple-touch-icon.png","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./ilustraciones.json","./manifest.webmanifest"]
+const FILES = ["./index.html","./app.e8ded4a02e.js","./app.e2a2ea4063.css","./apple-touch-icon.png","./icon-192.png","./icon-512.png","./icon-maskable-512.png","./ilustraciones.json","./manifest.webmanifest"]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))))
